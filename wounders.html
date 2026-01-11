@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Awesome CSS Responsive Navigation Menu</title>
+
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet"
+              href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+              integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+              crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+
+    <body>
+
+        <header>
+            <div class="banner">
+                <div class="banner-text">
+                    <h2>Travel</h2>
+                    <div class="text-wrapper">
+                        <div class="box b1">TajMahal,India</div>
+                        <div class="box b2">The Great Wall Of China,China</div>
+                        <div class="box b3">Machu Picchu,Peru</div>
+                        <div class="box b4">Machu Picchu,Peru</div>
+                        <div class="box b5">Chichén Itzá,Mexico</div>
+                        <div class="box b6">Petra,Jordan</div>
+                        <div class="box b7">The Colosseum - Italy</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- unused checkbox kept (not removed, not used) -->
+            <input type="checkbox" name="" id="chk1">
+
+            <div class="logo">
+                <h1><i>seven wonders</i></h1>
+            </div>
+
+            <div class="search-box">
+                <form action="https://www.google.com/search" method="get" target="_blank">
+                    <input type="text" name="q" id="srch" placeholder="search" list="input">
+                    <datalist id="input">
+                        <option value="Taj Mahal">
+                        <option value="Colosseum">
+                        <option value="Petra">
+                        <option value="Chichén Itzá">
+                        <option value="Christ The Redeemer">
+                        <option value="Machu Picchu">
+                        <option value="Great Wall of China">
+                    </datalist>
+                    <button type="submit"><i class="fa fa-search"></i></button>
+                </form>
+            </div>
+
+            <!-- THIS UL IS CONTROLLED BY menu-toggle -->
+            <ul>
+                <li><a href="wounders.html">Home</a></li>
+                <li><a href="first.html">About</a></li>
+                <li><a href="https://www.worldhistory.org/The_Seven_Wonders/">History</a></li>
+                <li><a href="https://www.worldatlas.com/geography/">Geography</a></li>
+                <li><a href="2nd.html">Mapping</a></li>
+                <li>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="form.html"><i class="fab fa-instagram"></i></a>
+                </li>
+            </ul>
+
+            <!-- HAMBURGER CONTROLLER -->
+            <input type="checkbox" id="menu-toggle">
+
+            <div class="menu">
+                <label for="menu-toggle">
+                    <i class="fa fa-bars"></i>
+                </label>
+            </div>
+
+        </header>
+
+    </body>
+</html>

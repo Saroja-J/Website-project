@@ -1,0 +1,335 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Arial; 
+}
+body{
+    font-family: poppins;
+     background: url(http://shikhabahety.com/wp-content/uploads/2013/06/seven_wonders_by_seven_wonders.png);
+     background-position: 0px 85px;
+     -webkit-background-size:100% 100%;
+     -moz-background-size: 100% 100%;
+     -o-background-size: 100% 100%;
+     background-size: 100% 100%;
+     height: 100vh;
+     
+       }
+.banner-text {
+    position:fixed;
+    top: 40%;
+    left: 50%;
+    width: 100%;
+    color: black;
+    transform: translate(-50%,-50%)
+}
+.banner-text h2 {
+    text-align: center;
+    font-size: 60px;
+     margin: 0;
+    color: blue;
+    text-transform: uppercase;
+    
+}
+.box{
+    font-size: 35px;
+    font-weight: bold;
+    opacity: 0;
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    font-family: century gothic;
+}
+.b1{
+    animation:ani1 15s infinite;
+}
+.b2{
+    animation:ani2 15s infinite;
+}
+.b3{
+    animation:ani3 15s infinite;
+}
+.b4{
+    animation:ani4 15s infinite;
+}
+.b5{
+    animation:ani5 15s infinite;
+}
+.b6{
+    animation:ani6 15s infinite;
+}
+.b7{
+    animation:ani7 15s infinite;
+}
+@keyframes ani1{
+    0%{
+        opacity: 0;
+    }
+    10%{
+        opacity: 1;
+    }
+    20%{
+        opacity: 0;
+    }
+}
+@keyframes ani2{
+    20%{
+        opacity: 0;
+    }
+    30%{
+        opacity: 1;
+    }
+    40%{
+        opacity: 0;
+    }
+}
+@keyframes ani3{
+    40%{
+        opacity: 0;
+    }
+    50%{
+        opacity: 1;
+    }
+    60%{
+        opacity: 0;
+    }
+}
+@keyframes ani4{
+    60%{
+        opacity: 0;
+    }
+    70%{
+        opacity: 1;
+    }
+    80%{
+        opacity: 0;
+    }
+}
+
+@keyframes ani5{
+    80%{
+        opacity: 0;
+    }
+    90%{
+        opacity: 1;
+    }
+    100%{
+        opacity: 0;
+    }
+}
+@keyframes ani6{
+    100%{
+        opacity: 0;
+    }
+    110%{
+        opacity: 1;
+    }
+    120%{
+        opacity: 0;
+    }
+}
+@keyframes ani7{
+    120%{
+        opacity: 0;
+    }
+    130%{
+        opacity: 1;
+    }
+    140%{
+        opacity: 0;
+    }
+}
+.contact{
+    background-position: 0px 85px;
+    -webkit-background-size:100% 100%;
+    -moz-background-size: 100% 100%;
+    -o-background-size: 100% 100%;
+    background-size: 100% 100%;
+    height: 100vh; 
+}
+
+.bg{
+    background-image: url("https://image.slidesharecdn.com/7wondersoftheworld-120615032739-phpapp02/95/7-wonders-of-the-world-1-728.jpg?cb=1339730943");
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.search-box button{
+    cursor: pointer;
+    width:40px;
+    height:40px;
+    border-radius: 30px;
+    border: none;
+    position: absolute;
+    top:0;
+    right:0;
+    transform: scale(0.9);
+    background: green;
+}
+       
+header{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    z-index: 99;
+    box-shadow: 0 0 10px #000;
+    background: rgba(0,0,0,0.5);
+}
+#chk1{
+    display: none;
+}
+i{
+    color: #fff;
+    cursor: pointer;
+}
+header .logo{
+    flex: 1;
+   color: #fff;
+   margin-left: 50px;
+   text-transform: uppercase;
+   font-size: 15px;
+}
+header .search-box{
+    flex: 1;
+    position: relative;
+}
+.search-box input{
+    width: 100%;
+    height: 40px;
+    border: none;
+    outline: none;
+    background: #f2f2f2;
+    border-radius: 30px;
+    color: gray;
+    font-size: 16px;
+    text-align: center;
+    padding-left: 50px;
+    padding-right: 40px;
+}
+.search-box button{
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    border-radius: 30px;
+    border:none;
+    position: absolute;
+    top: 0;
+    right: 0;
+    transform: scale(0.9);
+    background: green;
+}
+.search-box text{
+    color: #000;
+}
+header ul{
+    flex: 2;
+    display:flex;
+    justify-content: space-evenly;
+    justify-self: auto;
+}
+header ul li{
+    list-style: none;
+}
+header ul li a{
+    list-style: none;
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 10px 15px;
+    text-decoration-color: gray;
+}
+header ul li a:hover{
+    border-bottom: 2px solid cadetblue;
+}
+header .menu{
+    font-size: 2.5em;
+    display: none;
+}
+#menu-toggle {
+    display: none;
+}
+@media (max-width: 1000px) {
+    header ul {
+        position: fixed;
+        top: 100px;
+        right: -100%;
+        width: 50%;
+        height: calc(100vh - 100px);
+        flex-direction: column;
+        background: rgba(0,0,0,0.5);
+        transition: right 0.5s linear;
+    }
+
+    /* FIXED SELECTOR FOR HAMBURGER */
+    #menu-toggle:checked + .menu + ul {
+        right: 0;
+    }
+}
+@media(max-width:1000px){
+    .search-box button{
+        position: absolute;
+    }
+    header ul{
+        position: fixed;
+        top: 100px;
+        right: -100%;
+        background: rgba(0,0,0,0.5);
+        height: calc(100vh - 100px);
+        width: 50%;
+        flex-direction: column;
+        align-items: center;
+        transition: right 0.5s linear;
+    }
+    header .menu{
+        display:block;
+        width: 100px;
+        text-align: center;
+}
+
+}
+@media(max-width:600px){
+    header ,logo{
+        font-size: 10px;
+        margin-left: 8px;
+    }
+    header ul{
+        width:100%
+    }
+}
+
+/* ----- ADDITIONAL FIXES FOR HAMBURGER MENU ----- */
+header .menu label {
+    display: block;
+    cursor: pointer;
+    padding: 15px;
+    color: #fff;
+    z-index: 101;
+    position: relative;
+}
+
+header ul li {
+    margin: 20px 0;
+    text-align: center;
+}
+
+header ul li a {
+    font-size: 18px;
+}
+
+/* Ensure menu appears above everything */
+header ul {
+    z-index: 100;
+}
+
+/* Smooth slide-in animation for small screens */
+@media (max-width: 1000px) {
+    header ul {
+        transition: right 0.3s ease-in-out;
+    }
+}
